@@ -30,7 +30,7 @@ slug: /supply-scope-accessories-and-consumables
 | 200017 | New TCC Cartridge | ![Illustration for table on manual page 160](/img/manual/cell-5c20365a1e46.png "width=143 class=manual-article-image") |
 | 200053 | New ICC Cartridge | ^ |
 | 200174 | New ICC Cartridge for BactoSense PURE | ^ |
-| 200160 | New ACC Cartridge | ^ |
+| 200205 | New ACC Cartridge | ^ |
 | 200214 | New CBC Cartridge | ^ |
 | 200219 | New EBC Cartridge | ^ |
 | 200217 | New NBC Cartridge | ^ |
@@ -67,7 +67,7 @@ Available consumables are listed below. They can be ordered from your local sale
 | 200019 | Refill TCC cartridge |
 | 200054 | Refill ICC cartridge |
 | 200176 | Refill ICC for BactoSense PURE cartridge |
-| 200161 | Refill ACC cartridge |
+| 200206 | Refill ACC cartridge |
 | 200215 | Refill CBC cartridge |
 | 200220 | Refill EBC cartridge |
 | 200218 | Refill NBC cartridge |
